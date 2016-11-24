@@ -1,4 +1,3 @@
-## Ajustes no analisador
 
 Em 24/11/2016 alterado código da classe **BVSStandardAnalyzer** para passar considerar o hifen como um delimitador na geração das chaves 
 
