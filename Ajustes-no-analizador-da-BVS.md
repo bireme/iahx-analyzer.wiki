@@ -20,3 +20,5 @@ glass-ionomers
 
 Pois a classe não utilizava o hifen como um delimitador de palavras.
 
+[Link para a linha do código da alteração](https://github.com/bireme/iahx-analyzer/commit/412d51deb579c3407e1137364878282558d5f233#diff-f6ed366c03db5a114190c7fe804d60c6R35)
+
